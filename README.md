@@ -1,6 +1,11 @@
 # ucsc-trackhub
 
-Upload local BigWig (`.bw`) files to S3, write a UCSC `hub.txt`, publish that hub to S3, and print the URL you can paste into UCSC Track Hubs.
+`ucsc-trackhub` uploads local BigWig (`.bw`) files to S3, writes a UCSC `hub.txt`, publishes that hub to S3, and prints the URL you can paste into UCSC Track Hubs.
+
+Naming used in this repo:
+
+- Project, CLI, and install name: `ucsc-trackhub`
+- Python import package: `ucsc_trackhub` (underscores are required by Python)
 
 ## Install
 

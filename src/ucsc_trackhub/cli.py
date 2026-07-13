@@ -29,7 +29,8 @@ def _resolve_output_dir(requested_output_dir: str | None) -> Path:
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Upload BigWig files to S3 and publish a UCSC Genome Browser track hub."
+        prog="ucsc-trackhub",
+        description="Upload BigWig files to S3 and publish a UCSC Genome Browser track hub.",
     )
     parser.add_argument(
         "--bw-dir",

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ucsc-trackhub"
-description = "Publish BigWig files as UCSC Genome Browser track hubs."
+description = "ucsc-trackhub: publish BigWig files as UCSC Genome Browser track hubs."
 readme = "README.md"
 requires-python = ">=3.10"
 dynamic = ["version"]
